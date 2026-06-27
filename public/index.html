@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cosmo Task Console</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div class="stars"></div>
+    <main class="shell">
+      <section class="hero">
+        <p class="badge">COSMO TASK CONSOLE</p>
+        <h1>小宇宙タスク管理システム</h1>
+        <p class="lead">
+          依存ゼロのNode.js APIに、少しだけ宇宙の演出を宿したサンプルアプリです。
+        </p>
+      </section>
+
+      <section class="dashboard">
+        <article class="panel command-panel">
+          <h2>タスクを追加</h2>
+          <form id="task-form">
+            <label>
+              タイトル
+              <input id="title" name="title" required placeholder="例: Update README with cosmic truth" />
+            </label>
+
+            <label>
+              優先度
+              <select id="priority" name="priority">
+                <option value="high">high</option>
+                <option value="medium" selected>medium</option>
+                <option value="low">low</option>
+              </select>
+            </label>
+
+            <label>
+              期限
+              <input id="dueDate" name="dueDate" type="date" />
+            </label>
+
+            <button type="submit">コスモを燃やして登録</button>
+          </form>
+        </article>
+
+        <article class="panel status-panel">
+          <h2>ミッション状況</h2>
+          <div class="stats">
+            <div>
+              <strong id="total-count">0</strong>
+              <span>total</span>
+            </div>
+            <div>
+              <strong id="todo-count">0</strong>
+              <span>todo</span>
+            </div>
+            <div>
+              <strong id="done-count">0</strong>
+              <span>done</span>
+            </div>
+          </div>
+          <p id="signal" class="signal">API信号を受信中...</p>
+        </article>
+      </section>
+
+      <section class="panel task-panel">
+        <div class="task-header">
+          <h2>タスク一覧</h2>
+          <button id="reload" type="button">再同期</button>
+        </div>
+        <div id="tasks" class="tasks"></div>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

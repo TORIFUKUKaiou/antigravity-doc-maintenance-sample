@@ -1,0 +1,9 @@
+{
+  "name": "cosmo-task-api",
+  "version": "0.1.0",
+  "description": "A tiny dependency-free Node.js API and cosmic frontend for Antigravity SDK documentation maintenance experiments.",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js"
+  }
+}
